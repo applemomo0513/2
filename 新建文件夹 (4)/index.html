@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>海尔三筒洗衣机整合营销策划案 ——「敲一下，懒得刚刚好」</title>
+<style>
+  :root {
+    --bg: #FFFCF5;
+    --warm: #F5EDE0;
+    --blue: #4A8FE7;
+    --blue-light: #E8F2FC;
+    --blue-dark: #3B6FD4;
+    --text: #2C2C2C;
+    --text-secondary: #5A5A5A;
+    --text-muted: #8A8A8A;
+    --card-bg: #FFFFFF;
+    --card-shadow: 0 2px 16px rgba(0,0,0,0.05);
+    --card-shadow-hover: 0 6px 28px rgba(0,0,0,0.10);
+    --radius: 18px;
+    --radius-sm: 12px;
+    --gap: 24px;
+    --max-width: 800px;
+    --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { font-size: 17px; scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 60px 28px 40px;
+  }
+
+  /* ── Hero / Title ── */
+  .hero {
+    text-align: center;
+    padding: 48px 0 40px;
+    position: relative;
+  }
+
+  .hero-icon {
+    font-size: 56px;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.35;
+    color: var(--text);
+  }
+
+  .hero h1 .highlight {
+    color: var(--blue);
+  }
+
+  .hero .tagline {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .brand-line {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 4px 18px;
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    border-radius: 99px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  /* ── Section shared ── */
+  .section {
+    margin-bottom: var(--gap);
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-title .emoji {
+    font-size: 1.35rem;
+  }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 28px 28px 24px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(0,0,0,0.04);
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .card + .card { margin-top: 16px; }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+  }
+
+  @media (max-width: 640px) {
+    .card-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ── Insight ── */
+  .insight-block {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 28px 28px 24px;
+    border: 1px solid var(--warm);
+  }
+
+  .insight-block .label {
+    display: inline-block;
+    background: var(--blue);
+    color: #fff;
+    padding: 3px 14px;
+    border-radius: 99px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .insight-block p {
+    font-size: 0.98rem;
+    color: var(--text-secondary);
+  }
+
+  .insight-block strong {
+    color: var(--blue-dark);
+  }
+
+  .quote-inline {
+    display: inline-block;
+    background: rgba(74,143,231,0.08);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    color: var(--blue-dark);
+    font-size: 0.92rem;
+    margin: 4px 2px;
+  }
+
+  /* ── Strategy ── */
+  .strategy-badge {
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 5px 16px;
+    border-radius: 99px;
+    display: inline-block;
+    margin-bottom: 14px;
+  }
+
+  .strategy-quote {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--blue-dark);
+    margin-top: 12px;
+    padding-left: 16px;
+    border-left: 3px solid var(--blue);
+  }
+
+  /* ── Creative Cards ── */
+  .creative-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(0,0,0,0.04);
+  }
+
+  .creative-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .creative-card .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px; height: 32px;
+    background: var(--blue);
+    color: #fff;
+    border-radius: 50%;
+    font-weight: 800;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+  }
+
+  .creative-card h4 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .creative-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .tag {
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    padding: 3px 12px;
+    border-radius: 99px;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  /* ── KOL / Content Layer ── */
+  .tier-label {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--blue-dark);
+    margin-bottom: 4px;
+  }
+
+  .layer-type {
+    background: var(--bg);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    border-left: 4px solid var(--blue);
+  }
+
+  .layer-type h5 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .layer-type .role {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* ── Brief ── */
+  .brief-box {
+    background: linear-gradient(135deg, var(--bg) 0%, var(--blue-light) 100%);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    text-align: center;
+    border: 1px solid #C8DCF0;
+  }
+
+  .brief-box .brief-text {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--blue-dark);
+    letter-spacing: 0.04em;
+  }
+
+  .brief-box .brief-sub {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 6px;
+  }
+
+  /* ── Demo Video Card ── */
+  .demo-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 28px 28px 24px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid rgba(0,0,0,0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .demo-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .demo-card .time-stamp {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .demo-card .scene {
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+    line-height: 1.9;
+    color: var(--text-secondary);
+  }
+
+  .demo-card .pause {
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  .demo-card .action-line {
+    color: var(--blue-dark);
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 6px;
+    padding: 10px 14px;
+    background: var(--blue-light);
+    border-radius: var(--radius-sm);
+  }
+
+  .demo-card .subtitle-box {
+    margin-top: 14px;
+    padding: 14px 18px;
+    background: var(--bg);
+    border-radius: var(--radius-sm);
+    border-left: 3px solid var(--blue);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  .play-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    padding: 3px 12px;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  /* ── Mock Test ── */
+  .test-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid rgba(0,0,0,0.04);
+  }
+
+  .test-card .test-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .test-card .test-header h4 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--blue-dark);
+  }
+
+  .test-card .test-header p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .test-progress {
+    height: 6px;
+    background: var(--warm);
+    border-radius: 3px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+
+  .test-progress .bar {
+    width: 52%;
+    height: 100%;
+    background: var(--blue);
+    border-radius: 3px;
+  }
+
+  .test-q {
+    background: var(--bg);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin-bottom: 14px;
+  }
+
+  .test-q .q-num {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .test-q .q-text {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .test-opts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .test-opt {
+    padding: 10px 16px;
+    background: var(--bg);
+    border-radius: 10px;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    transition: background 0.15s;
+    cursor: default;
+    border: 1.5px solid transparent;
+  }
+
+  .test-opt:hover {
+    background: var(--blue-light);
+    border-color: var(--blue);
+    color: var(--blue-dark);
+  }
+
+  .test-opt.selected {
+    background: var(--blue-light);
+    border-color: var(--blue);
+    color: var(--blue-dark);
+    font-weight: 600;
+  }
+
+  .test-result-preview {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  @media (max-width: 640px) {
+    .test-result-preview {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .result-type {
+    background: var(--bg);
+    border-radius: var(--radius-sm);
+    padding: 16px 14px;
+    text-align: center;
+    transition: transform 0.15s ease;
+    cursor: default;
+  }
+
+  .result-type:hover {
+    transform: translateY(-2px);
+    background: var(--blue-light);
+  }
+
+  .result-type .type-emoji { font-size: 1.5rem; display: block; margin-bottom: 6px; }
+  .result-type .type-name { font-weight: 700; font-size: 0.88rem; color: var(--text); }
+  .result-type .type-desc { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+
+  /* ── Footer ── */
+  .footer-note {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #B0AAA0;
+    padding: 40px 0 20px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ── Divider ── */
+  .divider {
+    height: 2px;
+    background: linear-gradient(to right, #E8E0D8, #F0EBE4, #E8E0D8);
+    margin: 0 0 20px;
+    border-radius: 1px;
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ═══════ HERO / TITLE ═══════ -->
+  <header class="hero">
+    <span class="hero-icon">🥁</span>
+    <h1>
+      海尔三筒洗衣机整合营销策划案<br>
+      <span class="highlight">「敲一下，懒得刚刚好」</span>
+    </h1>
+
+    <span class="brand-line">海尔 × AI敲敲洗</span>
+  </header>
+
+  <!-- ═══════ 人群洞察 ═══════ -->
+  <section class="section">
+    <h2 class="section-title"><span class="emoji">🎯</span> 人群洞察</h2>
+    <div class="insight-block">
+      <span class="label">核心人群</span>
+      <p style="margin-bottom:10px;">
+        <strong>城市独居年轻群体 · 精致懒人</strong>
+      </p>
+      <p>
+        他们不是不爱干净，也不是不懂生活。<br>
+        他们是 <span class="quote-inline">「低能量生活」</span> 的践行者 ——<br>
+        <span class="quote-inline">「想精致，但没精力」</span><br>
+        下班后的每一分能量都要精打细算。
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════ 核心矛盾与策略 ═══════ -->
+  <section class="section">
+    <h2 class="section-title"><span class="emoji">💡</span> 核心矛盾与策略</h2>
+
+    <div class="card">
+      <span class="strategy-badge">🔍 核心矛盾</span>
+      <p>
+        年轻人<strong>不是不想精致</strong>，而是生活已经消耗了太多精力。<br>
+        三筒洗衣机解决的，不是「卫生认知」，而是<strong>「精致生活的执行成本」</strong>。
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="strategy-badge">🎯 核心策略</span>
+      <p>
+        把「懒」从负面标签变成<strong>生活态度</strong>，<br>
+        让三筒洗衣机成为<strong>「精致懒人」的身份符号</strong>。
+      </p>
+      <p class="strategy-quote">
+        「累了一天，也能轻松保持体面。」
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════ 核心创意玩法 ═══════ -->
+  <section class="section">
+    <h2 class="section-title"><span class="emoji">🔥</span> 三大核心创意玩法</h2>
+
+    <div class="card-grid">
+      <!-- 玩法 1 -->
+      <div class="creative-card">
+        <div class="num">1</div>
+        <h4>🥁 懒人敲筒挑战</h4>
+        <p>
+          海尔三筒洗衣机「AI敲敲洗」——轻敲专属筒自动启动，不用弯腰按键。自带<strong>解压感</strong>和<strong>仪式感</strong>，天生适合社交传播。
+        </p>
+        <p>
+          官方在抖音/小红书发起 <strong>#懒人敲筒挑战#</strong>，示范3秒敲筒画面，邀请用户比谁敲得「懒」得有创意。核心是<strong>姿势创意性</strong>，传播的是「懒到极致」的状态。
+        </p>
+        <div class="tag-row">
+          <span class="tag">#懒人敲筒挑战</span>
+          <span class="tag">仪式感</span>
+          <span class="tag">UGC裂变</span>
+        </div>
+      </div>
+
+      <!-- 玩法 2 -->
+      <div class="creative-card">
+        <div class="num">2</div>
+        <h4>🧠 精致懒人等级测试 H5</h4>
+        <p>
+          像 MBTI 一样的趣味测试 meme。问题涵盖：会不会攒袜子一起洗、会不会分颜色、会不会洗完不晒、运动服堆三天……
+        </p>
+        <p>
+          生成三种人格：<br>
+          「嘴硬型精致」「科技依赖型精致」「间歇性生活家」<br>
+          每种人格针对一个痛点，三筒洗衣机给出解答。
+        </p>
+        <div class="tag-row">
+          <span class="tag">H5测试</span>
+          <span class="tag">meme传播</span>
+          <span class="tag">人格共鸣</span>
+        </div>
+      </div>
+
+      <!-- 玩法 3 -->
+      <div class="creative-card">
+        <div class="num">3</div>
+        <h4>📍 长沙本地化落地</h4>
+        <p>
+          <strong>① 等级测试城市化改造：</strong>结合本地松弛性格，生成「长沙精致懒人图鉴」——解放西型 / 茶颜悦色型 / 宵夜社交型 / 周末露营型。
+        </p>
+        <p>
+          <strong>② 线下快闪店：</strong>设置展示机，素人到店打卡敲筒，拍短视频二次传播。
+        </p>
+        <div class="tag-row">
+          <span class="tag">城市定制</span>
+          <span class="tag">快闪店</span>
+          <span class="tag">素人打卡</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ 达人策略 ═══════ -->
+  <section class="section">
+    <h2 class="section-title"><span class="emoji">📣</span> 达人策略</h2>
+
+    <div class="card">
+      <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:8px;">
+        ⭐ 可联动<strong>湖南卫视艺人资源</strong>，以明星空降直播间 / 明星敲筒挑战视频作为话题引爆点
+      </p>
+      <p style="font-size:1.05rem; font-weight:700; color:var(--blue-dark); margin-top:8px;">
+        「累了一天，也能轻松保持体面。」
+      </p>
+      <p style="font-size:0.8rem; color:var(--text-muted);">所有达人内容统一传达的核心信息</p>
+    </div>
+
+    <!-- 分层 -->
+    <div class="card">
+      <h4 style="margin-bottom:12px; font-size:1rem;">📊 达人分层矩阵</h4>
+
+      <div style="margin-bottom:14px;">
+        <p class="tier-label">🔴 头部（1-2位）— 引爆话题 · 制造声量</p>
+        <p style="font-size:0.9rem; color:var(--text-secondary);">
+          @maybee是我（家居博主·精致懒人）&nbsp;|&nbsp; @丸糯不拉几（母婴博主·精致妈妈）
+        </p>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <p class="tier-label">🟡 腰部（5-10位）— 深内容 · 强互动</p>
+        <p style="font-size:0.9rem; color:var(--text-muted);">
+          选人标准：完播率和互动率比粉丝量重要
+        </p>
+      </div>
+
+      <div>
+        <p class="tier-label">🟢 素人KOC（100+）— 铺量 · 真实感</p>
+        <p style="font-size:0.9rem; color:var(--text-muted);">
+          内容逻辑：真实使用场景 + 真实痛点共鸣
+        </p>
+      </div>
+    </div>
+
+    <!-- 内容层 -->
+    <div class="card">
+      <h4 style="margin-bottom:12px; font-size:1rem;">🎬 内容层三类达人</h4>
+
+      <div class="layer-type" style="margin-bottom:12px;">
+        <h5>😩 第一类：生活崩溃型达人</h5>
+        <p style="font-size:0.88rem; color:var(--text-secondary);">
+          下班回家 · 夜宵结束 · 累瘫 · 不想分类
+        </p>
+        <p class="role">👊 负责：情绪共鸣</p>
+      </div>
+
+      <div class="layer-type" style="margin-bottom:12px;">
+        <h5>✨ 第二类：秩序恢复型达人</h5>
+        <p style="font-size:0.88rem; color:var(--text-secondary);">
+          分类洗 · 香香睡衣 · 真丝护理 · 精致感恢复
+        </p>
+        <p class="role">🌟 负责：生活向往</p>
+      </div>
+
+      <div class="layer-type">
+        <h5>🚀 第三类：挑战传播型达人</h5>
+        <p style="font-size:0.88rem; color:var(--text-secondary);">
+          专门玩敲筒挑战
+        </p>
+        <p class="role">💥 负责：破圈</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ 视频Demo文案 ═══════ -->
+  <section class="section">
+    <h2 class="section-title"><span class="emoji">🎬</span> 视频 Demo 文案</h2>
+
+    <div class="demo-card">
+      <div class="time-stamp">
+        <span class="play-badge">▶ DEMO</span>
+        <span>时长约 15s</span>
+      </div>
+
+      <div class="scene">
+        凌晨 1:30。<br>
+        女生回家。<br>
+        烧烤味外套、健身服、真丝睡衣堆在一起。<br>
+        <span class="pause">她盯了 3 秒。叹气。</span>
+      </div>
+
+      <p class="action-line">▸ 轻轻敲一下洗衣机。三个筒同时亮起。</p>
+
+      <div class="subtitle-box">
+        「今天已经很累了，<br>
+        &nbsp;干净这件事，<br>
+        &nbsp;就轻松一点吧。」
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ 精致懒人等级测试（静态模拟） ═══════ -->
+  <section class="section">
+    <h2 class="section-title"><span class="emoji">🧩</span> 精致懒人等级测试 <span style="font-weight:400;font-size:0.78rem;color:var(--text-muted);">静态视觉示意</span></h2>
+
+    <div class="test-card">
+      <div class="test-header">
+        <h4>🛋️ 你的精致懒人等级测试</h4>
+        <p>6 道题 · 像 MBTI 一样发现自己</p>
+      </div>
+
+      <div class="test-progress"><div class="bar"></div></div>
+
+      <!-- 示例问题 1 -->
+      <div class="test-q">
+        <div class="q-num">Q1 / 6</div>
+        <div class="q-text">攒了一周的袜子，你会？</div>
+      </div>
+      <div class="test-opts">
+        <div class="test-opt">A. 凑满一筒一起洗，高效省电</div>
+        <div class="test-opt">B. 每天手洗，受不了堆积</div>
+        <div class="test-opt selected">C. 攒到没得穿了再说 👈</div>
+      </div>
+
+      <!-- 示例问题 2（截断感） -->
+      <div class="test-q">
+        <div class="q-num">Q2 / 6</div>
+        <div class="q-text">健身服能堆几天才洗？</div>
+      </div>
+      <div class="test-opts">
+        <div class="test-opt">A. 当天就洗，汗味不行</div>
+        <div class="test-opt selected">B. 2-3天，反正有替换 👈</div>
+        <div class="test-opt">C. 闻到味道再说...</div>
+      </div>
+
+      <!-- 测试结果类型预览 -->
+      <p style="font-size:0.82rem; color:var(--text-muted); margin:18px 0 10px; text-align:center;">
+        ▼ 完成测试后将匹配以下人格类型
+      </p>
+
+      <div class="test-result-preview">
+        <div class="result-type">
+          <span class="type-emoji">😤</span>
+          <span class="type-name">嘴硬型精致</span>
+          <span class="type-desc">"我那不是懒，是战略性拖延"</span>
+        </div>
+        <div class="result-type">
+          <span class="type-emoji">🤖</span>
+          <span class="type-name">科技依赖型精致</span>
+          <span class="type-desc">"能交给机器的绝不动手"</span>
+        </div>
+        <div class="result-type">
+          <span class="type-emoji">🌗</span>
+          <span class="type-name">间歇性生活家</span>
+          <span class="type-desc">"周末精致两天，摆烂五天"</span>
+        </div>
+      </div>
+
+      <p style="text-align:center;margin-top:16px;font-size:0.8rem;color:var(--text-muted);">
+        💡 每种人格针对一个痛点 → 三筒洗衣机给出定制解答
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <div class="divider"></div>
+  <footer class="footer-note">
+    面试展示方案 · 非正式上线版本
+  </footer>
+
+</div>
+
+</body>
+</html>
